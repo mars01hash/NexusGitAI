@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+faiss-cpu
+python-dotenv
+PyGithub
+pydantic
